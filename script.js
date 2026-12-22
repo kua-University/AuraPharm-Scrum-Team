@@ -36,24 +36,24 @@ medicineForm.addEventListener("submit", function(event) {
     alert("Medicine registered successfully!");
 });
 
-function displayMedicines() {
-    medicineList.innerHTML = "";
+// function displayMedicines() {
+//     medicineList.innerHTML = "";
 
-    medicines.forEach(medicine => {
-        const row = document.createElement("tr");
+//     medicines.forEach(medicine => {
+//         const row = document.createElement("tr");
 
-        [
-            medicine.code,
-            medicine.name,
-            medicine.category,
-            medicine.quantity,
-            medicine.expiryDate
-        ].forEach(value => {
-            const cell = document.createElement("td");
-            cell.textContent = value;
-            row.appendChild(cell);
-        });
+//         [
+//             medicine.code,
+//             medicine.name,
+//             medicine.category,
+//             medicine.quantity,
+//             medicine.expiryDate
+//         ].forEach(value => {
+//             const cell = document.createElement("td");
+//             cell.textContent = value;
+//             row.appendChild(cell);
+//         });
 
-        medicineList.appendChild(row);
-    });
-}
+//         medicineList.appendChild(row);
+//     });
+// }
