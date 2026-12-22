@@ -4,6 +4,7 @@ const medicineList = document.getElementById("medicineList");
 
 let medicines = [];
 
+
 medicineForm.addEventListener("submit", function(event) {
     event.preventDefault();
 
